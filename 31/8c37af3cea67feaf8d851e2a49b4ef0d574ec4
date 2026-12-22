@@ -1,0 +1,35 @@
+README.md
+  s_5882d0b5a9cdcc::t_f126b9a1340639 56
+content/publications.json
+  s_5882d0b5a9cdcc::t_f126b9a1340639 154-155,168
+  s_5882d0b5a9cdcc::t_553bf2f7a06b19 211-212,221-222,227-228,230,234,238,242,245,250-251,264-265,267,271,275,279,282
+citations/cripo.bib
+  s_5882d0b5a9cdcc::t_c769ef48725e2d 10-11
+index.html
+  s_5882d0b5a9cdcc::t_c769ef48725e2d 142,156-157,214-234
+  s_5882d0b5a9cdcc::t_798f3115dcff75 235-238
+publications.bib
+  s_5882d0b5a9cdcc::t_c769ef48725e2d 55-56,84-94
+  s_5882d0b5a9cdcc::t_7a60139824b0d9 95-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "318c37af3cea67feaf8d851e2a49b4ef0d574ec4",
+  "prompts": {},
+  "sessions": {
+    "s_5882d0b5a9cdcc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edc0-1468-7b71-a8e4-015f11e0f304",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Guangcheng Zhu <zhuguangcheng@zju.edu.cn>"
+    }
+  },
+  "trace_turns": {
+    "t_553bf2f7a06b19": 14,
+    "t_c769ef48725e2d": 14,
+    "t_f126b9a1340639": 14
+  }
+}
