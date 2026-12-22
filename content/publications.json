@@ -14,8 +14,8 @@
       "Weiqiang Wang",
       "Gang Chen"
     ],
-    "venue": "arXiv",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
     "selected": true,
     "topic": "Rubric-based reinforcement learning",
     "links": [
@@ -32,7 +32,7 @@
         "url": "https://github.com/gczhu/CoCA"
       }
     ],
-    "bibtex": "@article{zhu2026coca,\n  title = {CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning},\n  author = {Guangcheng Zhu and Yingfan Ma and Xing Zheng and Haobo Wang and Shenzhi Yang and Kai Tang and Zhengqing Zang and Bowen Song and Weiqiang Wang and Gang Chen},\n  journal = {arXiv preprint arXiv:2610.17733},\n  year = {2026},\n  eprint = {2610.17733},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.17733}\n}\n",
+    "bibtex": "@article{zhu2026coca,\n  title = {CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning},\n  author = {Guangcheng Zhu and Yingfan Ma and Xing Zheng and Haobo Wang and Shenzhi Yang and Kai Tang and Zhengqing Zang and Bowen Song and Weiqiang Wang and Gang Chen},\n  journal = {arXiv preprint arXiv:2610.17733},\n  year = {2026},\n  eprint = {2610.17733},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.17733},\n  note = {Accepted to ICLR 2027}\n}\n",
     "equal_contributors": [
       "Guangcheng Zhu",
       "Yingfan Ma"
