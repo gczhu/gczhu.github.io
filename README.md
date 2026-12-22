@@ -53,7 +53,7 @@ python3 -m http.server 8000
 - PivotTrace 的 arXiv 页面明确标注接收于 NeurIPS 2026，页面已更新会议标注；BibTeX 保留 arXiv 记录并添加接收说明。
 - GeoMin 由本人确认接收于 KDD 2027，页面已更新；BibTeX 保留 arXiv 记录并添加接收说明。
 - CriPO 采用 arXiv v4 的最新题目和作者名单（末位作者为 Chenglong Wang）。
-- CoCA 已录用至 ICLR 2027，BibTeX 保留 arXiv 记录并添加录用说明。
+- CoCA 和 CriPO 均已被 ICLR 2027 录用，BibTeX 保留 arXiv 记录并添加录用说明。
 - CoCA 的共同一作标记来自论文正文；TraPO 的 Shenzhi Yang 与 Guangcheng Zhu 标注共同一作，由本人确认。
 - 其他未从论文来源核实会议接收状态的工作保留 arXiv 标注。
 - 个人简介和教育经历根据本人提供的信息整理；没有添加未经提供的实习经历、奖项、CV 或 Scholar 主页。

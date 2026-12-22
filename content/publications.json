@@ -151,8 +151,8 @@
       "Haobo Wang",
       "Chenglong Wang"
     ],
-    "venue": "arXiv",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
     "selected": false,
     "topic": "Rubric-based reinforcement learning",
     "links": [
@@ -165,7 +165,7 @@
         "url": "https://arxiv.org/pdf/2607.18082"
       }
     ],
-    "bibtex": "@article{DBLP:journals/corr/abs-2607-18082,\n  title = {CriPO: Enhancing Rubric-based RL via Self-Distillation},\n  author = {Mingxuan Xia and Yuhang Yang and Chao Ye and Shuai Zhu and Shenzhi Yang and Guangcheng Zhu and Yuhang Zhang and Cheng Peng and Haobo Wang and Chenglong Wang},\n  journal = {CoRR},\n  year = {2026},\n  volume = {abs/2607.18082},\n  doi = {10.48550/ARXIV.2607.18082},\n  eprint = {2607.18082},\n  archivePrefix = {arXiv},\n  url = {https://doi.org/10.48550/arXiv.2607.18082}\n}\n",
+    "bibtex": "@article{DBLP:journals/corr/abs-2607-18082,\n  title = {CriPO: Enhancing Rubric-based RL via Self-Distillation},\n  author = {Mingxuan Xia and Yuhang Yang and Chao Ye and Shuai Zhu and Shenzhi Yang and Guangcheng Zhu and Yuhang Zhang and Cheng Peng and Haobo Wang and Chenglong Wang},\n  journal = {CoRR},\n  year = {2026},\n  volume = {abs/2607.18082},\n  doi = {10.48550/ARXIV.2607.18082},\n  eprint = {2607.18082},\n  archivePrefix = {arXiv},\n  url = {https://doi.org/10.48550/arXiv.2607.18082},\n  note = {Accepted to ICLR 2027}\n}\n",
     "equal_contributors": [],
     "sort_date": "2026-07-20"
   },
@@ -208,43 +208,6 @@
     "sort_date": "2026-06-04"
   },
   {
-    "id": "pivottrace",
-    "title": "Smart Picks in the Dark: Towards Efficient RLVR for Reasoning via Tracing Metacognitive Pivots",
-    "authors": [
-      "Guangcheng Zhu",
-      "Shenzhi Yang",
-      "Haobo Wang",
-      "Xing Zheng",
-      "Yingfan Ma",
-      "Xuening Feng",
-      "Zhongqi Chen",
-      "Bowen Song",
-      "Weiqiang Wang",
-      "Gang Chen"
-    ],
-    "venue": "NeurIPS",
-    "year": 2026,
-    "selected": true,
-    "topic": "Data selection",
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://arxiv.org/abs/2606.04503"
-      },
-      {
-        "label": "pdf",
-        "url": "https://arxiv.org/pdf/2606.04503"
-      },
-      {
-        "label": "code",
-        "url": "https://github.com/gczhu/PivotTrace"
-      }
-    ],
-    "bibtex": "@article{DBLP:journals/corr/abs-2606-04503,\n  title = {Smart Picks in the Dark: Towards Efficient {RLVR} for Reasoning via Tracing Metacognitive Pivots},\n  author = {Guangcheng Zhu and Shenzhi Yang and Haobo Wang and Xing Zheng and Yingfan Ma and Xuening Feng and Zhongqi Chen and Bowen Song and Weiqiang Wang and Gang Chen},\n  journal = {CoRR},\n  year = {2026},\n  volume = {abs/2606.04503},\n  doi = {10.48550/ARXIV.2606.04503},\n  eprint = {2606.04503},\n  archivePrefix = {arXiv},\n  url = {https://doi.org/10.48550/arXiv.2606.04503},\n  note = {Accepted to NeurIPS 2026}\n}\n",
-    "equal_contributors": [],
-    "sort_date": "2026-06-03"
-  },
-  {
     "id": "geomin",
     "title": "GeoMin: Data-Efficient Semi-Supervised RLVR via Geometric Distribution Modeling",
     "authors": [
@@ -280,6 +243,43 @@
       }
     ],
     "bibtex": "@article{DBLP:journals/corr/abs-2606-04516,\n  title = {GeoMin: Data-Efficient Semi-Supervised {RLVR} via Geometric Distribution Modeling},\n  author = {Guangcheng Zhu and Shenzhi Yang and Haobo Wang and Xing Zheng and Yingfan Ma and Xuening Feng and Zhongqi Chen and Kai Tang and Zhengqing Zang and Bowen Song and Weiqiang Wang and Gang Chen},\n  journal = {CoRR},\n  year = {2026},\n  volume = {abs/2606.04516},\n  doi = {10.48550/ARXIV.2606.04516},\n  eprint = {2606.04516},\n  archivePrefix = {arXiv},\n  url = {https://doi.org/10.48550/arXiv.2606.04516},\n  note = {Accepted to KDD 2027}\n}\n",
+    "equal_contributors": [],
+    "sort_date": "2026-06-03"
+  },
+  {
+    "id": "pivottrace",
+    "title": "Smart Picks in the Dark: Towards Efficient RLVR for Reasoning via Tracing Metacognitive Pivots",
+    "authors": [
+      "Guangcheng Zhu",
+      "Shenzhi Yang",
+      "Haobo Wang",
+      "Xing Zheng",
+      "Yingfan Ma",
+      "Xuening Feng",
+      "Zhongqi Chen",
+      "Bowen Song",
+      "Weiqiang Wang",
+      "Gang Chen"
+    ],
+    "venue": "NeurIPS",
+    "year": 2026,
+    "selected": true,
+    "topic": "Data selection",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2606.04503"
+      },
+      {
+        "label": "pdf",
+        "url": "https://arxiv.org/pdf/2606.04503"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/gczhu/PivotTrace"
+      }
+    ],
+    "bibtex": "@article{DBLP:journals/corr/abs-2606-04503,\n  title = {Smart Picks in the Dark: Towards Efficient {RLVR} for Reasoning via Tracing Metacognitive Pivots},\n  author = {Guangcheng Zhu and Shenzhi Yang and Haobo Wang and Xing Zheng and Yingfan Ma and Xuening Feng and Zhongqi Chen and Bowen Song and Weiqiang Wang and Gang Chen},\n  journal = {CoRR},\n  year = {2026},\n  volume = {abs/2606.04503},\n  doi = {10.48550/ARXIV.2606.04503},\n  eprint = {2606.04503},\n  archivePrefix = {arXiv},\n  url = {https://doi.org/10.48550/arXiv.2606.04503},\n  note = {Accepted to NeurIPS 2026}\n}\n",
     "equal_contributors": [],
     "sort_date": "2026-06-03"
   },
