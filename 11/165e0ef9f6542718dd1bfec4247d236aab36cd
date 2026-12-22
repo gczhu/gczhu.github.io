@@ -1,0 +1,26 @@
+citations/coca.bib
+  s_5882d0b5a9cdcc::t_4c66d643414197 8-9
+index.html
+  s_5882d0b5a9cdcc::t_4c66d643414197 49,61-62,367
+publications.bib
+  s_5882d0b5a9cdcc::t_4c66d643414197 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "11165e0ef9f6542718dd1bfec4247d236aab36cd",
+  "prompts": {},
+  "sessions": {
+    "s_5882d0b5a9cdcc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edc0-1468-7b71-a8e4-015f11e0f304",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Guangcheng Zhu <zhuguangcheng@zju.edu.cn>"
+    }
+  },
+  "trace_turns": {
+    "t_4c66d643414197": 12
+  }
+}
